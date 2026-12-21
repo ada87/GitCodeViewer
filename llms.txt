@@ -19,7 +19,7 @@ This file gives agents a concise, LLM-friendly overview of GitCode Viewer and li
 ## Key Product Facts
 
 - AI assistant that explores repos, explains code, hunts bugs, and summarizes or translates docs.
-- Bring your own API key: 24 provider presets or any OpenAI-compatible endpoint, read-only and on-device.
+- Bring your own API key: 24 provider presets or any OpenAI-compatible endpoint; read-only, with the key stored on-device.
 - High-performance Git on mobile: clone, pull, branch, log, tag, checkout, diff.
 - Inline Git blame, author annotations, and historical revision viewing.
 - Syntax highlighting, outline, and symbols for 30+ languages.
@@ -45,7 +45,7 @@ Markdown, PDF, Word, Excel, PowerPoint, RTF, CSV / TSV, Mermaid diagrams, and Ju
 
 ### Does it provide AI services?
 
-No. The AI assistant requires you to bring your own API key. The app is fully offline — your key is encrypted and stored only on your phone, never sent anywhere, and it can't be viewed again once saved.
+Not as a hosted service: the app includes no AI credits and runs no AI models of its own — bring your own API key. The key is encrypted and stored only on your device, and is sent only to the AI provider you configure. Reading cloned repositories works offline; the AI assistant needs a network connection. The key can't be viewed again once saved.
 
 ### Can the AI assistant modify my code?
 
@@ -81,7 +81,7 @@ Functionally, nothing. To comply with Chinese regulations, the mainland China li
 
 ### Does GitCode Viewer collect user data?
 
-No. It collects no analytics, no tracking, and no telemetry. Network traffic goes directly between your device and your Git provider.
+No. The app has no analytics, tracking, or telemetry. Network requests go directly from your device to the Git or AI provider you configure.
 
 ## Contact
 
