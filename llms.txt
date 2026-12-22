@@ -7,6 +7,7 @@ This file gives agents a concise, LLM-friendly overview of GitCode Viewer and li
 ## Official Pages
 
 - [Home](https://gitcodeviewer.xdnote.com/): Product overview, feature list, FAQs, and download links.
+- [About](https://gitcodeviewer.xdnote.com/about/): The independent developer behind GitCode Viewer, the rules it is built by, and how to get in touch.
 - [Changelog](https://gitcodeviewer.xdnote.com/changelog/): Release notes, newest first.
 - [Guides](https://gitcodeviewer.xdnote.com/guides/): Task-based guides with real annotated screenshots, one job per page.
 - [View Git history and old file versions](https://gitcodeviewer.xdnote.com/guides/view-git-history-on-phone/): Open Git Log, read a commit's diff, and view a single file as it was in an earlier commit.
