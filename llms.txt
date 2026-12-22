@@ -8,6 +8,14 @@ This file gives agents a concise, LLM-friendly overview of GitCode Viewer and li
 
 - [Home](https://gitcodeviewer.xdnote.com/): Product overview, feature list, FAQs, and download links.
 - [Changelog](https://gitcodeviewer.xdnote.com/changelog/): Release notes, newest first.
+- [Guides](https://gitcodeviewer.xdnote.com/guides/): Task-based guides with real annotated screenshots, one job per page.
+- [View Git history and old file versions](https://gitcodeviewer.xdnote.com/guides/view-git-history-on-phone/): Open Git Log, read a commit's diff, and view a single file as it was in an earlier commit.
+- [Find out who changed a line (Git blame)](https://gitcodeviewer.xdnote.com/guides/git-blame-on-phone/): See who last changed a block of code and which commit it was in, then expand it to read the lines and commit actions.
+- [Read a GitHub repository offline](https://gitcodeviewer.xdnote.com/guides/read-github-offline-on-phone/): Public repositories need only an HTTPS URL. Private repositories ask for a token when authentication is required, or you can set up an SSH key first.
+- [Open Jupyter, PDF and Office files from a repo](https://gitcodeviewer.xdnote.com/guides/open-documents-on-phone/): Open Jupyter notebooks, PDFs, Word, Excel, and Markdown files directly from a repository, with no export step.
+- [Clone a private repository with SSH or a token](https://gitcodeviewer.xdnote.com/guides/clone-private-repo-on-phone/): Generate an SSH key or add a personal access token, then clone private repositories.
+- [Clone only a single branch](https://gitcodeviewer.xdnote.com/guides/clone-single-branch-on-phone/): Download only one branch to save time and storage. The app prompts for large repositories by default, or you can make it ask for every multi-branch repository.
+- [Hidden gestures and shortcuts](https://gitcodeviewer.xdnote.com/guides/hidden-gestures-and-shortcuts/): Long-press tabs, copy a commit ID, and open the file tree from the left edge: shortcuts that are easy to miss.
 - [Privacy Policy](https://gitcodeviewer.xdnote.com/privacy/): Data handling — the app collects no analytics, tracking, or telemetry.
 - [Terms of Service](https://gitcodeviewer.xdnote.com/terms/): Licence, one-time paid upgrade, refunds, AI assistant, and liability.
 
