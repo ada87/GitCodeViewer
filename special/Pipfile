@@ -1,0 +1,15 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+requests = "*"
+rich = ">=13.0"
+pytest = { version = "*", extras = ["toml"] }
+
+[dev-packages]
+ruff = "*"
+
+[requires]
+python_version = "3.12"

@@ -1,0 +1,30 @@
+{
+  "_readme": [
+    "This file locks the dependencies of your project to a known state"
+  ],
+  "content-hash": "a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6",
+  "packages": [
+    {
+      "name": "monolog/monolog",
+      "version": "3.9.0",
+      "type": "library",
+      "license": ["MIT"],
+      "require": {
+        "php": ">=8.1",
+        "psr/log": "^2.0 || ^3.0"
+      }
+    },
+    {
+      "name": "symfony/console",
+      "version": "v7.2.1",
+      "type": "library",
+      "license": ["MIT"],
+      "require": {
+        "php": ">=8.2"
+      }
+    }
+  ],
+  "packages-dev": [],
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

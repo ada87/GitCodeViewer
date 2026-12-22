@@ -1,0 +1,15 @@
+# Rake tasks for the demo project
+require "rake/testtask"
+
+Rake::TestTask.new(:test) do |t|
+  t.libs << "test"
+  t.test_files = FileList["test/**/*_test.rb"]
+end
+
+desc "Build the release artifact"
+task :build do
+  sh "mkdir -p dist"
+  sh "tar -czf dist/app.tar.gz lib README"
+end
+
+task default: :test

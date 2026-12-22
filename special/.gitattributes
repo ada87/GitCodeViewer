@@ -1,0 +1,5 @@
+# Attributes demo — patterns below are examples only
+*.png binary
+*.jpg binary
+*.psd binary
+*.bat text eol=crlf

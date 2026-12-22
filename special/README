@@ -1,0 +1,27 @@
+# Special Filename Demo
+
+This folder contains small demo files for **filename-based language inference**.
+Open them in GitCode Viewer to check syntax highlighting, comments, and icons.
+
+## Highlights
+
+- `.env` / `.env.local` — dotenv / properties highlighting, `#` comments
+- `.gitignore` / `.dockerignore` / `.gitattributes` — ignore-file highlighting; only `#` lines are comments, `!pattern` stays plain text
+- `Cargo.lock` / `Pipfile` / `poetry.lock` / `rust-toolchain` — TOML
+- `.babelrc` / `.prettierrc` / `composer.lock` — JSON
+- `yarn.lock` / `pubspec.lock` / `Podfile.lock` / `.clang-format` — YAML
+- `.editorconfig` / `settings.ini` / `app.conf` / `.npmrc` / `gradle.properties` — properties / INI
+- `.bashrc` / `.zshrc` / `PKGBUILD` / `gradlew` — Bash
+- `Gemfile` / `Rakefile` / `Vagrantfile` / `Fastfile` — Ruby
+- `Jenkinsfile` / `build.gradle` — Groovy
+- `CMakeLists.txt` / `tool.cmake` — CMake
+- `Dockerfile` / `Dockerfile.dev` / `Containerfile` / `worker.dockerfile` — Dockerfile
+- `Makefile` — Makefile (highlighted with Shell mode)
+- `nginx.conf` — Nginx
+- `go.mod` — Go
+- `README` (this file) — Markdown
+
+## Notes
+
+- `special/.gitignore` only contains example patterns and does not ignore any demo file here.
+- All values, keys, and hashes are fake demo data.

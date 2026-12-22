@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+dist/
+build/
+*.log
+!important.log
+
+# Local secrets (example patterns only; none of the demo files match)
+secrets/
+*.secret

@@ -1,0 +1,8 @@
+# Ignore local dependencies and build artifacts
+node_modules
+.git
+.gitignore
+*.md
+
+# Keep the README for image metadata
+!README.md

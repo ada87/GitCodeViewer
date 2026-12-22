@@ -1,0 +1,19 @@
+# Maintainer: Demo <demo@example.com>
+pkgname=gitcode-viewer-cli
+pkgver=1.7.4
+pkgrel=1
+pkgdesc="GitCode Viewer command line helpers"
+arch=('x86_64' 'aarch64')
+url="https://github.com/ada87/GitCodeViewer"
+license=('MIT')
+depends=('glibc' 'gcc-libs')
+source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
+
+build() {
+  cd "$srcdir/$pkgname-$pkgver"
+  cargo build --release --locked
+}
+
+package() {
+  install -Dm755 target/release/gitcode-viewer-cli "$pkgdir/usr/bin/gitcode-viewer-cli"
+}
